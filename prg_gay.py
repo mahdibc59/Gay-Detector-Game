@@ -60,7 +60,7 @@ root.configure(fg_color="purple")
 mfont=("Vazir",12)
 label2 = CTkLabel(
     root,
-    text="P.S. If you quit the program or don't finish it, you're a fucking asshole (except me, of course).\nSo please answer the questions honestly.")
+    text=("P.S. If you quit the program or don't finish it, you're a fucking asshole (except me, of course).\nSo please answer the questions honestly."),
                         fg_color="red",text_color="white",font=mfont,corner_radius=5)
 label2.pack(side="bottom",pady=15)
 label=CTkLabel(root,text=" ",font=("Bnazanin",20),fg_color="purple")
